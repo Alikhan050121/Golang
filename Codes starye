@@ -1,0 +1,180 @@
+package main
+
+import (
+	"fmt"
+)
+// func main(){
+// 	var day int
+// 	fmt.Scan(&day)
+// 	switch day
+// }
+
+//2
+	// type CPU struct{
+	// 	chastota int
+	// 	yaderscount int
+	// }
+	// func (c CPU) Computer(){
+	// 	fmt.Printf("chastota %v, yaderscount %v", c.chastota,c.yaderscount)
+	// }
+	// func main(){
+	// 	cpu:= CPU{ chastota: 50, yaderscount: 8}
+	// 	cpu.Computer()
+	// }
+
+//1 
+// type Person struct{
+// 	name string
+// 	age int
+// 	Employee
+// }
+// func (p Person) Description(){
+// fmt.Printf("Name %v, age %v", p.name, p.age)
+// }
+
+// type Employee struct{
+// 	dolzhnost string
+// 	salary int
+// }
+// func (e Employee) Empl(){
+// 	fmt.Printf(" Dolzhost %v, salary %v", e.dolzhnost, e.salary)
+// }
+
+// func main() {
+// 	employee:= Employee{ dolzhnost:"operator", salary:180000}
+// 	person := Person{ name:"Zhasik", age:18}
+// 	person.Description()
+// 	employee.Empl()
+
+
+	// perevorot
+	// 	s := "Hello"
+	// reversed := rr(s)
+	// 	fmt.Println(s, reversed)
+	// }
+	// func rr(s string) string{
+	// 	r:=[]rune(s)
+	// 	for i, j:=0, len(r)-1; i<j; i,j=i+1,j-1{
+	// 		r[i], r[j] = r[j], r [i]
+	// 	}
+	// 	return string(r)
+	// }
+
+	// s := "lol"
+	// p := pal(s)
+	// fmt.Println(s,p)
+	// }
+	// func pal(s string) bool{
+	//     for i := 0; i < len(s); i++ {
+	//         if s[i] != s[len(s)-1-i] {
+	//             return false
+	//         }
+	//     }
+	//     return true
+
+	// s:= "Hi, my name is Alikhan! "
+	// fmt.Println( s, cout(s))
+	// }
+
+	// func cout(s string) int{
+	//     inW:= false
+	//     count := 0
+
+	//     for _, char := range s {
+	//         if char != ' ' && char != '\n' {
+	//             if !inW {
+	//                 inW = true
+	//                 count++
+	//             }
+	//         } else {
+	//             inW = false
+	//         }
+	//     }
+
+	//     return count
+	// }
+
+	// s:= "1234532342323452461234 "
+	// fmt.Println(s,removeDuplicates(s))
+	// }
+	// func removeDuplicates(s string) string {
+	//     seen := make(map[rune]bool)
+	//     result := []rune{}
+
+	//     for _, ch := range s {
+	//         if !seen[ch] {
+	//             seen[ch] = true
+	//             result = append(result, ch)
+	//         }
+	//     }
+
+	//     return string(result)
+	// }
+
+	// s:="Alikhan and the friends"
+	// s = strings.ToLower(s)
+	// fmt.Println( s, cout(s))
+
+	// }
+	// func cout(s string)int{
+	// 	l:= "aeoyui"
+	// 	inW:= false
+	// 	count:= 0
+	// 	for _, v1 := range s{
+
+	// 	for _, v2 := range l{
+	// 		if v1 == v2{
+	// 			if !inW{
+	// 				inW =true
+	// 				count++
+	// 			}
+	// 		}else{
+	// 			inW=false
+	// 		}
+	// 	}
+	// }
+	// return count
+	// }
+
+	// 	s := "Kazakh are greatest country in the world"
+	// 	s = strings.ToLower(s)
+	// 	result := []rune{}
+	// 	for _, v := range s {
+	// 		if v!= ' ' && v !='\n' {
+	// 			result = append(result, v)
+	// 		}
+	// 	fmt.Println(string(s))
+	// }
+
+	a := map[int]string{100: "Adil", 2: "Alikhan"}
+	fmt.Println(a[3])
+	fmt.Println(a[100])
+
+	a[5] = "Lolo"
+	a[100] = "Eldar"
+	fmt.Println(a[100])
+
+	value, exist := a[5]
+	fmt.Println(value,exist)
+	
+
+	mapExample := map[int]int{1: 0, 2:400, 3:1000}
+	fmt.Println(mapExample[40])
+
+	if v, exist := mapExample[100]; exist {
+		fmt.Println(v)
+	}
+
+	for key, value := range mapExample {
+		fmt.Println(key, value)
+	}
+	Error nil
+	var nilMap map[int]int
+	nilMap[1] = 2
+
+	map1 := make(map[int]string)
+	map1[2] = "World"
+	fmt.Println(map1)
+
+	
+}
